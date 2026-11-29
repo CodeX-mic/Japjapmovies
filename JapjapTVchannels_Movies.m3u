@@ -1329,6 +1329,31 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5186/default_primary.mpd
 
 #EXTM3U
 #EXTM3U
+#EXTM3U
+#EXTINF:-1 group-title="Trending Movies 2026",Time of Death
+https://archive.org/download/movies_20261128/Time%20of%20Death-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",Drive - The Pretenders
+https://archive.org/download/drive-the-pretenders-1080-p/Drive%20-%20The%20Pretenders-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",Runner
+https://archive.org/download/runner-1080-p/Runner-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",Backrooms
+https://archive.org/download/backrooms-1080-p/Backrooms-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",Insidious Out of the Further
+https://archive.org/download/insidious-out-of-the-further-1080-p/Insidious_%20Out%20of%20the%20Further-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",The Dog Stars
+https://archive.org/download/the-dog-stars-1080-p/The%20Dog%20Stars-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",Matchbox the Movie
+https://archive.org/download/matchbox-the-movie-1080-p/Matchbox%20the%20Movie-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",Run Hide Fight Infidels
+https://archive.org/download/run-hide-fight-infidels-1080-p/Run%20Hide%20Fight_%20Infidels-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",Rage of Stars
+https://archive.org/download/rage-of-stars-1080-p/Rage%20of%20Stars_1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",One Last Shot
+https://archive.org/download/one-last-shot-1080-p/One%20Last%20Shot-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",Drive Through Fire
+https://archive.org/download/drive-through-fire-1080-p/Drive%20Through%20Fire-1080P.mp4
+#EXTINF:-1 group-title="Trending Movies 2026",Breeder
+https://archive.org/download/breeder-1080-p/Breeder-1080P.mp4
 
 # --- HORROR ---
 #EXTINF:-1 group-title="Horror",The End of Oak Street
